@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pastel Heaven</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .heading-font {
+        font-family: "Playfair Display", serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-100">
+    <div class="max-w-6xl mx-auto bg-white shadow-md">
+      <!-- NAVBAR -->
+      <nav
+        class="flex justify-between items-center px-10 py-6 text-xs tracking-widest text-gray-600 uppercase"
+      >
+        <div>🍰</div>
+        <ul class="flex gap-8">
+          <li>Home</li>
+          <li>Pages</li>
+          <li>Portfolio</li>
+          <li>Blog</li>
+          <li>Elements</li>
+        </ul>
+        <div>🔍 🛒</div>
+      </nav>
+
+      <!-- HERO -->
+      <div class="relative">
+        <img
+          src="https://images.unsplash.com/photo-1551024601-bec78aea704b"
+          class="w-full h-[420px] object-cover"
+        />
+        <div
+          class="absolute inset-0 flex flex-col justify-center items-center text-white"
+        >
+          <h1 class="heading-font text-6xl italic">Pastel heaven</h1>
+          <button
+            class="mt-6 px-6 py-2 bg-white text-gray-700 text-xs uppercase tracking-widest"
+          >
+            Discover
+          </button>
+        </div>
+      </div>
+
+      <!-- CARDS -->
+      <div class="grid md:grid-cols-3 gap-8 px-10 py-12 text-center">
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e"
+            class="w-full h-52 object-cover"
+          />
+          <h3 class="mt-5 heading-font">CREAM CAKES</h3>
+          <p class="text-xs text-gray-500">Lorem ipsum dolor sit amet.</p>
+        </div>
+
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff"
+            class="w-full h-52 object-cover"
+          />
+          <h3 class="mt-5 heading-font">SUGAR FLAVOUR</h3>
+          <p class="text-xs text-gray-500">Lorem ipsum dolor sit amet.</p>
+        </div>
+
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1565958011703-44f9829ba187"
+            class="w-full h-52 object-cover"
+          />
+          <h3 class="mt-5 heading-font">BLUEBERRY TART</h3>
+          <p class="text-xs text-gray-500">Lorem ipsum dolor sit amet.</p>
+        </div>
+      </div>
+
+      <!-- ✅ FIXED DAILY OFFER -->
+      <div class="relative mx-10 mb-14 rounded overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1559622214-f8a9850965bb"
+          class="w-full h-64 object-cover"
+        />
+
+        <div class="absolute inset-0 flex flex-col justify-center pl-12">
+          <h2 class="heading-font text-2xl text-gray-800">DAILY OFFERS</h2>
+          <p class="text-xs text-gray-600 mt-2">
+            Commodo viverra maecenas accumsan.
+          </p>
+
+          <!-- ✅ FIXED BUTTON -->
+          <button
+            class="mt-4 w-fit px-5 py-2 bg-yellow-400 text-white text-xs tracking-widest hover:bg-yellow-500 transition"
+          >
+            READ MORE
+          </button>
+        </div>
+      </div>
+
+      <!-- CUPS -->
+      <div class="text-center px-10 pb-12">
+        <p class="italic text-gray-400 text-sm">best deals for you</p>
+        <h2 class="heading-font text-3xl mt-2 mb-10">CUPS OF CUTENESS</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-10">
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1587668178277-295251f900ce"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Eclair Cup</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1551024601-bec78aea704b"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Cream Cookies</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=200&q=80"
+              onerror="this.src = 'https://picsum.photos/200?food3'"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Ginger Snap</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1542826438-bd32f43d626f"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Choco Cookie</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Raspberry Bun</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1565958011703-44f9829ba187"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Fruit Tart</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1603532648955-039310d9ed75"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Chocolate Crunch</p>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1587241321921-91a834d6d191"
+              class="w-24 h-24 mx-auto rounded-full object-cover"
+            />
+            <p class="text-xs mt-2">Custard Bun</p>
+          </div>
+        </div>
+      </div>
+      <!-- BIRTHDAY -->
+      <div class="relative mx-10 mb-16 rounded overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52"
+          class="w-full h-64 object-cover"
+        />
+
+        <div class="absolute inset-0 flex justify-between items-center px-12">
+          <div>
+            <h2 class="heading-font text-xl">BIRTHDAY CUPS</h2>
+            <p class="text-xs">Perfect for celebrations</p>
+          </div>
+          <button
+            class="bg-yellow-400 text-white px-4 py-2 text-xs tracking-widest hover:bg-yellow-500"
+          >
+            READ MORE
+          </button>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="text-center text-gray-400 text-xs pb-8">
+        thanks for visiting!
+      </div>
+    </div>
+  </body>
+</html>
